@@ -1,0 +1,11 @@
+streamlit
+groq
+sentence-transformers
+faiss-cpu
+pypdf
+langchain
+langchain-text-splitters
+numpy
+python-dotenv
+torch
+torchvision

@@ -1,0 +1,8 @@
+prism_env/
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc
+*.pkl
+*.index
+.DS_Store
